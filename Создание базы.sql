@@ -116,7 +116,7 @@ INSERT INTO ElementTypes (Id, Name, Description, DefaultWidth, DefaultHeight, De
   "min": 0,
   "max": 100,
   "step": 1,
-  "defaultValue": 50,
+  "defaultValue": 0,
   "showValue": true,
   "showTicks": false
 }');
