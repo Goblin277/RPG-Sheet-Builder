@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\templates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\templates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\charactersheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\charactersheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\elementtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\elementtypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\models\\templateelements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:models\\templateelements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|c:\\projectefanova\\test_rpg_sheet_maker\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E111A05E-B424-4BE6-A5F3-C044093E25AF}|TEST_rpg_sheet_maker.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\appsettings.json*",
+              "RelativeToolTip": "appsettings.json*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T15:14:53.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "users.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\users.cs",
+              "RelativeDocumentMoniker": "Models\\users.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\users.cs",
+              "RelativeToolTip": "Models\\users.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:05:49.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "templateelements.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\templateelements.cs",
+              "RelativeDocumentMoniker": "Models\\templateelements.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\templateelements.cs*",
+              "RelativeToolTip": "Models\\templateelements.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:05:42.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "templates.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\templates.cs",
+              "RelativeDocumentMoniker": "Models\\templates.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\templates.cs",
+              "RelativeToolTip": "Models\\templates.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:05:01.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "charactersheets.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\charactersheets.cs",
+              "RelativeDocumentMoniker": "Models\\charactersheets.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\charactersheets.cs*",
+              "RelativeToolTip": "Models\\charactersheets.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:04:52.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "elementtypes.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\elementtypes.cs",
+              "RelativeDocumentMoniker": "Models\\elementtypes.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\elementtypes.cs*",
+              "RelativeToolTip": "Models\\elementtypes.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBMAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:04:06.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Models\\AppDbContext.cs*",
+              "RelativeToolTip": "Models\\AppDbContext.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:03:30.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T15:02:49.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\ProjectEfanova\\TEST_rpg_sheet_maker\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:38:56.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
