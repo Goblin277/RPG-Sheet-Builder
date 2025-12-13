@@ -245,7 +245,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref, reactive, onMounted } from 'vue';
+import { computed, ref, reactive, onMounted, onUnmounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import api from '../services/api';
 import { useAuthStore } from '../stores/authStore';
@@ -335,6 +335,14 @@ function setImageInputRef(elementId: number, el: any) {
   if (el && el instanceof HTMLInputElement) {
     imageInputs.value[elementId] = el;
   }
+}
+
+function handleResize() {
+  sheetElements.value.forEach(element => {
+    if (element.type === 'image' && characterData[element.id]) {
+      resizeImageIfNeeded(element.id);
+    }
+  });
 }
 
 async function loadTemplateAndCharacter() {
@@ -430,6 +438,15 @@ async function loadTemplateAndCharacter() {
     if (!characterSystem.value.trim()) {
       characterSystem.value = templateName.value;
     }
+
+    
+  setTimeout(() => {
+      sheetElements.value.forEach(element => {
+        if (element.type === 'image' && characterData[element.id]) {
+          resizeImageIfNeeded(element.id);
+        }
+      });
+    }, 500); 
   } catch (error) {
     console.error('Ошибка загрузки:', error);
     saveError.value = 'Не удалось загрузить шаблон или данные персонажа';
@@ -549,11 +566,94 @@ function handleImageUpload(elementId: number, event: Event) {
 
   saveError.value = '';
 
+  const img = new Image();
   const reader = new FileReader();
+  
   reader.onload = (e) => {
-    characterData[elementId] = e.target?.result as string;
+    const originalDataUrl = e.target?.result as string;
+    
+    img.onload = () => {
+      const blockWidth = element?.width || 100;
+      const blockHeight = element?.height || 100;
+      
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+      
+      if (!ctx) {
+        characterData[elementId] = originalDataUrl;
+        return;
+      }
+      
+      const imgRatio = img.width / img.height;
+      const blockRatio = blockWidth / blockHeight;
+      
+      let finalWidth, finalHeight;
+      
+      if (imgRatio > blockRatio) {
+        finalWidth = blockWidth - 10; 
+        finalHeight = finalWidth / imgRatio;
+      } else {
+        finalHeight = blockHeight - 10; 
+        finalWidth = finalHeight * imgRatio;
+      }
+      
+      canvas.width = finalWidth;
+      canvas.height = finalHeight;
+      
+      ctx.drawImage(img, 0, 0, finalWidth, finalHeight);
+
+      const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.8);
+      characterData[elementId] = compressedDataUrl;
+    };
+    
+    img.src = originalDataUrl;
   };
+  
   reader.readAsDataURL(file);
+}
+
+function resizeImageIfNeeded(elementId: number) {
+  const imgUrl = characterData[elementId];
+  if (!imgUrl || !imgUrl.startsWith('data:image')) return;
+  
+  const element = sheetElements.value.find(el => el.id === elementId);
+  if (!element) return;
+  
+  const img = new Image();
+  img.onload = () => {
+    const blockWidth = element.width - 16; 
+    const blockHeight = element.height - 16;
+    
+    if (img.width <= blockWidth && img.height <= blockHeight) {
+      return;
+    }
+    
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+    
+    if (!ctx) return;
+    
+    const imgRatio = img.width / img.height;
+    const blockRatio = blockWidth / blockHeight;
+    
+    let finalWidth, finalHeight;
+    
+    if (imgRatio > blockRatio) {
+      finalWidth = blockWidth;
+      finalHeight = finalWidth / imgRatio;
+    } else {
+      finalHeight = blockHeight;
+      finalWidth = finalHeight * imgRatio;
+    }
+    
+    canvas.width = finalWidth;
+    canvas.height = finalHeight;
+    
+    ctx.drawImage(img, 0, 0, finalWidth, finalHeight);
+    const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.8);
+    characterData[elementId] = compressedDataUrl;
+  };
+  img.src = imgUrl;
 }
 
 function removeImage(elementId: number) {
@@ -668,8 +768,13 @@ function toggleBorders() {
 }
 
 onMounted(async () => {
+  window.addEventListener('resize', handleResize);
   ownerId.value = resolveCurrentUserId();
   await loadTemplateAndCharacter();
+});
+
+onUnmounted(() => {
+  window.removeEventListener('resize', handleResize);
 });
 
 const getFontStyles = (element: SheetElement) => {
@@ -996,15 +1101,17 @@ const getFontStyles = (element: SheetElement) => {
   position: relative;
   width: 100%;
   height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
 }
 
 .image-preview img {
-  display: block;
   max-width: 100%;
   max-height: 100%;
-  width: 100%;
-  height: 100%;
+  width: auto;
+  height: auto;
   object-fit: contain;
 }
 
@@ -1224,6 +1331,11 @@ const getFontStyles = (element: SheetElement) => {
   }
   
   .image-preview img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
     border: 1px solid #000;
   }
   
