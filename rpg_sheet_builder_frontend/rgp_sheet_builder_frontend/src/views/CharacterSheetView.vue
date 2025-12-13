@@ -861,7 +861,7 @@ const getFontStyles = (element: SheetElement) => {
   margin: 0;
   color: #2C1810;
   font-size: 1.1rem;
-  text-align: center;
+  text-align: left;
 }
 
 .element-text {
