@@ -1240,29 +1240,59 @@ const getFontStyles = (element: SheetElement) => {
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    width: 210mm; /* A4 width */
+    height: 297mm; /* A4 height */
+  }
+  
   .character-sheet-container {
     background: white;
     padding: 0;
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    overflow: hidden;
   }
   
   .header,
   .sheet-actions,
   .status {
-    display: none;
+    display: none !important;
   }
   
   .character-sheet {
     padding: 0;
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    overflow: hidden;
   }
   
   .a4-sheet {
     box-shadow: none;
-    width: 100%;
-    height: auto;
+    width: 210mm !important;
+    height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+    max-height: 297mm !important;
+    overflow: hidden !important;
   }
   
   .sheet-element {
     border: 1px solid #000;
+    page-break-inside: avoid;
+  }
+  
+  .a4-sheet > * {
+    max-height: 297mm !important;
   }
 
   .slider-btn {
@@ -1384,6 +1414,12 @@ const getFontStyles = (element: SheetElement) => {
   textarea:not(:placeholder-shown) {
     color: black !important;
   }
+  
+  * {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1406,126 +1442,15 @@ const getFontStyles = (element: SheetElement) => {
     align-items: center;
   }
   
-  .a4-sheet {
-    width: 100%;
-    height: auto;
-    min-height: 1123px;
-    transform: scale(0.8);
-    transform-origin: top center;
-  }
+.a4-sheet {
+  position: relative;
+  width: 794px; 
+  height: 1123px; 
+  background: white;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  max-height: 1123px; 
+  overflow: hidden; 
 }
-
-@media print {
-  .character-sheet-container {
-    background: white;
-    padding: 0;
-  }
-  
-  .header,
-  .sheet-actions,
-  .status {
-    display: none;
-  }
-  
-  .character-sheet {
-    padding: 0;
-  }
-  
-  .a4-sheet {
-    box-shadow: none;
-    width: 100%;
-    height: auto;
-  }
-  
-  .sheet-element {
-    border: 1px solid #000;
-  }
-
-  .slider-btn {
-    display: none !important;
-  }
-  
-  .slider-value {
-    display: none !important;
-  }
-  
-  .slider-dots span {
-    color: #000 !important;
-    font-size: 1.2rem !important;
-  }
-  
-  .slider-dots span.filled {
-    color: #000 !important;
-    font-weight: bold !important;
-  }
-  
-  .slider-dots span:not(.filled) {
-    opacity: 0.3 !important;
-  }
-
-  input, select, button {
-    border: 1px solid #000 !important;
-    background: white !important;
-  }
-  
-  .element-image .image-placeholder {
-    border: 2px dashed #000 !important;
-    background: transparent !important;
-    min-height: 140px;
-    position: relative;
-  }
-  
-  .element-image .image-placeholder::before {
-    font-size: 24px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-  }
-  
-  .element-image .image-placeholder span {
-    display: flex;
-    justify-content: center;
-  }
-  
-  .image-preview img {
-    border: 1px solid #000;
-  }
-  
-  .remove-image,
-  .image-input {
-    display: none !important;
-  }
-  .element-image .image-placeholder.print-empty {
-    border: 2px dashed #000 !important;
-    background: transparent !important;
-    position: relative;
-    width: 90% !important; 
-    height: 90% !important; 
-    margin: 5% auto !important; 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  
-  .element-image .image-placeholder.print-empty .print-hidden {
-    display: none !important;
-  }
-  
-  .element-image .image-placeholder.print-empty::before {
-    display: none;
-  }
-
-  .image-preview img {
-    border: 1px solid #000;
-    min-width: 90% !important;
-    min-height: 90% !important;
-    margin: 5% auto !important;
-  }
-
-  .remove-image,
-  .image-input {
-    display: none !important;
-  }
 }
 </style>
